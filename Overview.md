@@ -1,0 +1,14 @@
+# Project Overview
+
+This project was developed to detect manufacturing defects in the CT3680 audio delay module. The CT3680 was designed by Cabintech Global LLC for use in musical equipment such as guitar pedals and synthesizers to create various audio effects. 
+
+(photo)
+
+Prior to shipping to customers, all newly manufactured modules must be tested for manufacturing defects. This includes short circuits, open circuits, and defective or missing components. 
+
+(Background Note)
+
+Previously a series of manual tests were used to detect these defects, including validation of current flow, control voltages, option inputs, program inputs, sampling rates, tap tempo, audio passthrough and delay line memory. The manual testing process took up to 10 minues per module to complete. When processing incoming shipments of 1000 modules at a time, testing could take weeks to accomplish. Additionally, the process was open to human error. This project, the “CT3680 Automated Testing Platform” was designed to automate the testing process to improve the efficiency and reliability of hardware testing these modules.
+
+There were many significant challenges in this project ranging from mechanical requirements, complex use of both digital and analog signal processing, validation of a wide range of possible manufacturing defects, and interacting with existing web service APIs in the Cabintech corporate cloud. It was also required that a user interface be developed that would allow for efficient and reliable testing of hundreds of modules in a short period of time.
+The project development encompassed a wide range of technologies including 3D design and printing, electronic circuit design, printed circuit board development, and software at multiple levels in the system (firmware running on a microcontroller, Java servlets and HTML/CSS running in a local Tomcat webserver, JavaScript UI management, and interfacing with secure web service APIs in the Cabintech corporate cloud).
