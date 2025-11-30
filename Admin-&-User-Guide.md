@@ -1,11 +1,11 @@
 ## Admin Guide
--	Overview of deployment and prerequisites (e.g. Tomcat installation, JDK, etc)
--	Clone Java repo, import into Eclipse
---       Build and run in Eclipse with Eclipse hosted Tomcat server
--	Or export WAR file and deploy to any Tomcat server
--	Clone firmware repo
--	Import to Sloeber
--	Build and install to connected Teensy 4.1 microcontroller
+- Overview of deployment and prerequisites (e.g. Tomcat installation, JDK, etc)
+- Clone Java repo, import into Eclipse
+- Build and run in Eclipse with Eclipse hosted Tomcat server
+-     Or export WAR file and deploy to any Tomcat server
+- Clone firmware repo
+- Import to Sloeber
+- Build and install to connected Teensy 4.1 microcontroller
 
 ## User Guide
 -	Connect PC and PCB using USB cable
