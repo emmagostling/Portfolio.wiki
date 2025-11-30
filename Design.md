@@ -1,17 +1,17 @@
-#Project Design
+# Project Design
 
 The solution includes a combination of mechanical systems, electronic hardware, software and firmware, each interacting with the other to run a series of tests on the module. Additionally, the software interacts with the enterprise server to update the database for all passing modules.
 
 (insert ‘solution’ slide from video)
 
-###Mechanical Design
+### Mechanical Design
 A mechanical test fixture is used to hold the module in place on the test platform PCB and make reliable connections with all 48 electrical pins of the module. The fixture was developed as a 3D design using Sketchup, and manufactured with a 3D printer. Several iterations were made to refine the mechanical operation of the fixture.
 
 (insert photo or 3D rendering)
 
 Requirements for this design included the ability to easily and safely insert and remove the module from the fixture. This was accomplished using spring-loaded connector pins which secure the module in place (snap-in) and also provide reliable electrical contact. A mechanical lever system was developed to remove the module from the fixture without risk of damage by forcing the module straight up out of the spring loaded connector pins.
 
-###Electronic Hardware Design:
+### Electronic Hardware Design:
 
 To automate the testing of both digital and analog systems it was necessary to design various circuits to interface the CT3680 module with a microcontroller which could then orchestrate specific tests by applying input test signals to the module, and reading output signals. These circuits included:
 
@@ -30,7 +30,7 @@ Each of these circuits was prototyped and then incorporated into a single printe
 
 Insert PCB photo (complete or raw board)
 
-###Firmware Design:
+### Firmware Design:
 
 The firmware runs on an Arduino-based microcontroller hosted on the test platform PCB, and implements the code for each of the individual testing steps. Based on commands received from the PC, the microcontroller sends out electrical signals across the PCB and processes the results, returning pass/fail response messages back to the PC via the USB port.
 
@@ -38,7 +38,7 @@ The firmware was written in C/C++ using the Sloeber (Eclipse-based) development 
 
 (insert code snipet and description)
 
-###Application Software Design
+### Application Software Design
 
 The application software consists of a web-based UI and Java servlets running in a Tomcat web container. This infrastructure runs on a local PC inside the Cabintech corporate VPN. This application is not exposed to the public internet.
 The UI allows for automated testing as well as manual testing, and sends API requests to the Tomcat servlets to run the various testing procedures. The servlets send commands for each of these tests over the USB port to the microcontroller which coordinates the electrical signal testing.
@@ -49,7 +49,7 @@ The application software is written in Java (servlets) and HTML/CSS/JavaScript (
 
 (need good diagram here)
 
-###UI Design
+### UI Design
 
 The UI itself is relatively minimal, and was designed with the intention of being quick and easy to use. Users will be performing the same basic task hundreds of times, so the less they have to click around within the UI the better. There are only two pages, the auto-testing page and the manual testing page. The auto-testing page has a few pre/post-test checkbox options and displays the progress status on the right, indicating how much of the testing sequence has been completed.
 
