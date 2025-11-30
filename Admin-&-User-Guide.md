@@ -1,7 +1,7 @@
 ## Admin Guide
 -	Overview of deployment and prerequisites (e.g. Tomcat installation, JDK, etc)
 -	Clone Java repo, import into Eclipse
-\t-       Build and run in Eclipse with Eclipse hosted Tomcat server
+--       Build and run in Eclipse with Eclipse hosted Tomcat server
 -	Or export WAR file and deploy to any Tomcat server
 -	Clone firmware repo
 -	Import to Sloeber
