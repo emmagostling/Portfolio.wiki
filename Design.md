@@ -7,7 +7,7 @@ The solution includes a combination of mechanical systems, electronic hardware, 
 ### Mechanical Design
 A mechanical test fixture is used to hold the module in place on the test platform PCB and make reliable connections with all 48 electrical pins of the module. The fixture was developed as a 3D design using Sketchup, and manufactured with a 3D printer. Several iterations were made to refine the mechanical operation of the fixture.
 
-(insert photo or 3D rendering)
+![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/testFixture.png)
 
 Requirements for this design included the ability to easily and safely insert and remove the module from the fixture. This was accomplished using spring-loaded connector pins which secure the module in place (snap-in) and also provide reliable electrical contact. A mechanical lever system was developed to remove the module from the fixture without risk of damage by forcing the module straight up out of the spring loaded connector pins.
 
@@ -28,7 +28,7 @@ To automate the testing of both digital and analog systems it was necessary to d
 
 Each of these circuits was prototyped and then incorporated into a single printed circuit board design. The PCB was manufactured and populated (soldered) with the required components, tested, and debugged.
 
-Insert PCB photo (complete or raw board)
+![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/PCB.png)
 
 ### Firmware Design:
 
@@ -47,7 +47,7 @@ The application software is written in Java (servlets) and HTML/CSS/JavaScript (
 
 (insert code snipet from a servlet)
 
-(need good diagram here)
+![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/architecture.png)
 
 ### UI Design
 
