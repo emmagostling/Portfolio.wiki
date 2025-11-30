@@ -2,7 +2,7 @@
 
 The solution includes a combination of mechanical systems, electronic hardware, software and firmware, each interacting with the other to run a series of tests on the module. Additionally, the software interacts with the enterprise server to update the database for all passing modules.
 
-(insert ‘solution’ slide from video)
+![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/solution.png)
 
 ### Mechanical Design
 A mechanical test fixture is used to hold the module in place on the test platform PCB and make reliable connections with all 48 electrical pins of the module. The fixture was developed as a 3D design using Sketchup, and manufactured with a 3D printer. Several iterations were made to refine the mechanical operation of the fixture.
