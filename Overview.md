@@ -6,7 +6,6 @@ This project was developed to detect manufacturing defects in the CT3680 audio d
 
 Prior to shipping to customers, all newly manufactured modules must be tested for manufacturing defects. This includes short circuits, open circuits, and defective or missing components. 
 
-(Background Note)
 > [!NOTE]
 > Previously a series of manual tests were used to detect these defects, including validation of current flow, control voltages, option inputs, program inputs, sampling rates, tap tempo, audio passthrough and delay line memory. The manual testing process took up to 10 minutes per module to complete. When processing incoming shipments of 1000 modules at a time, testing could take weeks to accomplish. Additionally, the process was open to human error. This project, the “CT3680 Automated Testing Platform” was designed to automate the testing process to improve the efficiency and reliability of hardware testing these modules.
 
