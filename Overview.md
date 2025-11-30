@@ -2,7 +2,7 @@
 
 This project was developed to detect manufacturing defects in the CT3680 audio delay module. The CT3680 was designed by Cabintech Global LLC for use in musical equipment such as guitar pedals and synthesizers to create various audio effects. 
 
-(photo)
+[CT3680 Delay Module](images/CT3680.jpg)
 
 Prior to shipping to customers, all newly manufactured modules must be tested for manufacturing defects. This includes short circuits, open circuits, and defective or missing components. 
 
