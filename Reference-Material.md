@@ -1,0 +1,10 @@
+[Project Proposal](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/ProjectProposal.docx)
+
+[Project Requirements Document](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/ProjectRequirementsDocument.docx)
+
+[Architectural Design Document](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/ArchitecturalDesignDocument.docx)
+
+[Showcase Poster](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/CT452_ShowcasePoster.pdf)
+
+
+
