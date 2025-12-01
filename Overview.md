@@ -14,4 +14,8 @@ There were many significant challenges in this project ranging from mechanical r
 The project development encompassed a wide range of technologies including 3D design and printing, electronic circuit design, printed circuit board development, and software at multiple levels in the system (firmware running on a microcontroller, Java servlets and HTML/CSS running in a local Tomcat webserver, JavaScript UI management, and interfacing with secure web service APIs in the Cabintech corporate cloud).
 
 ## Project Results
-All the requirements of this project were met and the system is in active use by Cabintech Global for production devices. Testing time was reduced from 10 minutes to 1 minute per module, a 10X reduction that will save 150 work hours for every 1000 modules tested. Integration with the corporate back-end systems has enabled more accurate stock management and makes modules available for sale as soon as they have completed testing without any additional manual data entry. We expect this platform to serve as the basis for more advanced testing including functional testing of new module features as they are developed.
+All the requirements of this project were met and the system is in active use by Cabintech Global for production devices. 
+
+<img width="2432" height="546" alt="image" src="https://github.com/user-attachments/assets/f2c0a28e-adc4-40c6-9007-7d5629c6e48f" />
+
+Testing time was reduced from 10 minutes to 1 minute per module, a 10X reduction that will save 150 work hours for every 1000 modules tested. Integration with the corporate back-end systems has enabled more accurate stock management and makes modules available for sale as soon as they have completed testing without any additional manual data entry. We expect this platform to serve as the basis for more advanced testing including functional testing of new module features as they are developed.
