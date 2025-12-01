@@ -6,6 +6,8 @@
 
 [Showcase Poster](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/CST452_ShowcasePoster.pdf)
 
+[Demonstration Video](https://youtu.be/47-oVTOaSDA)
+
 
 
 
