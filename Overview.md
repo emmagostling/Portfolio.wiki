@@ -1,6 +1,6 @@
 # Project Overview
 
-This project was developed to detect manufacturing defects in the CT3680 audio delay module. The CT3680 was designed by Cabintech Global LLC for use in musical equipment such as guitar pedals and synthesizers to create various audio effects. 
+This project was developed to detect manufacturing defects in the [CT3680 audio delay module](https://cabintechglobal.com/ct3680). The CT3680 was designed by Cabintech Global LLC for use in musical equipment such as guitar pedals and synthesizers to create various audio effects. 
 
 ![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/CT3680.jpg)
 
