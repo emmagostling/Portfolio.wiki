@@ -4,7 +4,7 @@
 
 [Architectural Design Document](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/ArchitecturalDesignDocument.docx)
 
-[Showcase Poster](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/CT452_ShowcasePoster.pdf)
+[Showcase Poster](https://github.com/emmagostling/Portfolio/blob/main/referenceMaterial/CST452_ShowcasePoster.pdf)
 
 
 
