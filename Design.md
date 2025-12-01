@@ -36,7 +36,9 @@ The firmware runs on an Arduino-based microcontroller hosted on the test platfor
 
 The firmware was written in C/C++ using the Sloeber (Eclipse-based) development platform, Github for version control, and various open source libraries for management of the USB interface, LCD, and other utility functions.
 
-(insert code snipet and description)
+The following is a typical 'verify' function in the firmware used to validate a specific feature of the module. This verify function tests the module's ability to switch between 4 different sampling rates.
+
+<img width="680" height="770" alt="image" src="https://github.com/user-attachments/assets/28204892-959c-46cd-91be-5f11a5af8e01" />
 
 ### Application Software Design
 
