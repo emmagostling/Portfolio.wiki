@@ -16,6 +16,7 @@ The project development encompassed a wide range of technologies including 3D de
 ## Project Results
 All the requirements of this project were met and the system is in active use by Cabintech Global for production devices. 
 
-<img height="100" alt="image" src="https://github.com/user-attachments/assets/f2c0a28e-adc4-40c6-9007-7d5629c6e48f" />
+<img height="100" alt="image" src="https://github.com/user-attachments/assets/98c1befe-20cb-4cf2-8d0d-e370a1bf5a7a" />
+
 
 Testing time was reduced from 10 minutes to 1 minute per module, a 10X reduction that will save 150 work hours for every 1000 modules tested. Integration with the corporate back-end systems has enabled more accurate stock management and makes modules available for sale as soon as they have completed testing without any additional manual data entry. We expect this platform to serve as the basis for more advanced testing including functional testing of new module features as they are developed.
