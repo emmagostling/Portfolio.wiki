@@ -42,6 +42,8 @@ The following is a typical 'verify' function in the firmware used to validate a 
 
 ### Application Software Design
 
+![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/architecture.png)
+
 The application software consists of a web-based UI and Java servlets running in a Tomcat web container. This infrastructure runs on a local PC inside the Cabintech corporate VPN. This application is not exposed to the public internet.
 The UI allows for automated testing as well as manual testing, and sends API requests to the Tomcat servlets to run the various testing procedures. The servlets send commands for each of these tests over the USB port to the microcontroller which coordinates the electrical signal testing.
 
@@ -50,9 +52,6 @@ The application software is written in Java (servlets) and HTML/CSS/JavaScript (
 The following is a snippet of code from a key Java servlet (**RunTests.java**) which implements the sequencing of automated testing. For each test in the sequence it defines starting and ending estimated time (for the UI progress indicator) and sends them on an asynchronous stream to the JavaScript running in the browser. It then executes the test via the USB port (encapsulated in the _performTest()_ function), and finally sends the results of the test on the same asynchronous connection.
 
 <img width="945" height="515" alt="image" src="https://github.com/user-attachments/assets/14bd2d4b-ba97-4e8f-a36c-7070fca856b5" />
-
-
-![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/architecture.png)
 
 ### UI Design
 
