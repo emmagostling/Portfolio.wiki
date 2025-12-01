@@ -59,5 +59,7 @@ The UI itself is relatively minimal, and was designed with the intention of bein
 
 The UI was designed with HTML, CSS, and Javascript to manage UI state and interact with servlets running in the local Tomcat instance.
 
-(javascript snipet)
+The following is a snippet of JavaScript code that draws the circular pie chart of automated test progress.
+<img width="853" height="832" alt="image" src="https://github.com/user-attachments/assets/d5522a1c-57bc-40e7-a5bb-806eb7c71197" />
+
 
