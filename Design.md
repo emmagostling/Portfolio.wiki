@@ -47,7 +47,10 @@ The UI allows for automated testing as well as manual testing, and sends API req
 
 The application software is written in Java (servlets) and HTML/CSS/JavaScript (web browser) using the Eclipse IDE and GitHub for version control. The servlets provide the connection between the browser-based user interface and the USB interface to the microcontroller and implement the logic for running the automated test sequences. Asynchronous servlets provide real-time updates to the web UI for long running operations. Additional servlets act as a proxy to the secure Cabintech web APIs hosted in AWS. Those APIs are used to update the corporate back-end system to track module registrations and stock counts.
 
-(insert code snipet from a servlet)
+The following is a snippet of code from a key Java servlet (**RunTests.java**) which implements the sequencing of automated testing. For each test in the sequence it defines starting and ending estimated time (for the UI progress indicator) and sends them on an asynchronous stream to the JavaScript running in the browser. It then executes the test via the USB port (encapsulated in the _performTest()_ function), and finally sends the results of the test on the same asynchronous connection.
+
+<img width="945" height="515" alt="image" src="https://github.com/user-attachments/assets/14bd2d4b-ba97-4e8f-a36c-7070fca856b5" />
+
 
 ![CT3680 Delay Module](https://github.com/emmagostling/Portfolio/blob/main/images/architecture.png)
 
